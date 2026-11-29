@@ -2,7 +2,7 @@
 <html>
 <head>
     <meta charset="UTF-8">
-    <title>Archifulbo - Historial de Fútbol</title>
+    <title>Archifulbo - Historial de Fútbol</title> <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="icon" type="image/png" href="favicon_transparente.png">
     
     <meta property="og:title" content="Archifulbo - El Historial del Fútbol">
@@ -76,6 +76,17 @@
         .legal-content ul { padding-left: 20px; margin-top: 10px; }
         .legal-content li { margin-bottom: 8px; }
         .legal-content a { color: #38bdf8; text-decoration: none; }
+    @media (max-width: 800px) {
+  .main-container { flex-direction: column; }
+  .sidebar { width: 100%; height: auto; position: static; display: flex; flex-wrap: wrap; gap: 6px; padding: 12px; border-right: none; border-bottom: 1px solid #1e293b; }
+  .sidebar-title { width: 100%; margin-bottom: 10px; }
+  .sidebar-title img { max-width: 160px !important; }
+  .nav-btn { width: auto; flex: 1 1 30%; margin: 0; padding: 10px 6px; text-align: center; font-size: 0.8rem; }
+  .content { padding: 12px; }
+  .selector-bar { flex-wrap: wrap; }
+  .resumen-container { overflow-x: auto; }
+  .goleadas-table { min-width: 560px; }
+}
     </style>
 </head>
 <body>
